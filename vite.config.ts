@@ -17,6 +17,9 @@ const bufferPolyfill = require.resolve("buffer/index.js");
 const forceBufferPolyfill = {
   name: "force-buffer-polyfill",
   enforce: "pre" as const,
+  // Dev pre-bundles `buffer` correctly on its own; forcing the raw CJS file there
+  // breaks named-export interop. Only needed for the production bundle.
+  apply: "build" as const,
   resolveId(id: string) {
     if (id === "buffer" || id === "node:buffer") return bufferPolyfill;
     return null;
