@@ -1,4 +1,6 @@
+import "@/lib/buffer-polyfill";
 import { useCallback, useEffect, useMemo, useState } from "react";
+
 import { ConnectionProvider, WalletProvider, useConnection, useWallet } from "@solana/wallet-adapter-react";
 import { WalletModalProvider, WalletMultiButton } from "@solana/wallet-adapter-react-ui";
 import { PublicKey, Transaction } from "@solana/web3.js";
