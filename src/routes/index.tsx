@@ -2,7 +2,12 @@ import { createFileRoute, ClientOnly } from "@tanstack/react-router";
 import { Suspense, lazy } from "react";
 import { TOKEN_MINT } from "@/lib/token";
 
-const BurnApp = lazy(() => import("@/components/BurnApp"));
+const BurnApp = lazy(async () => {
+  // Must run before the Solana chunk evaluates: it touches Buffer at module scope.
+  await import("@/lib/buffer-polyfill");
+  return import("@/components/BurnApp");
+});
+
 
 export const Route = createFileRoute("/")({
   head: () => ({
