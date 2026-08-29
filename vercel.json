@@ -1,0 +1,8 @@
+{
+  "framework": "tanstack-start",
+  "installCommand": "bun install",
+  "buildCommand": "bun run build",
+  "env": {
+    "NITRO_PRESET": "vercel"
+  }
+}
