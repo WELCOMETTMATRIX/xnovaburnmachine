@@ -1,21 +1,36 @@
-import memeHolding from "@/assets/meme-holding.png.asset.json";
-import memeCoins from "@/assets/meme-coins.png.asset.json";
-import memeFacepalm from "@/assets/meme-facepalm.png.asset.json";
-import memeCheers from "@/assets/meme-cheers.png.asset.json";
-import memeSlide from "@/assets/meme-slide.png.asset.json";
-import memeSad from "@/assets/meme-sad.png.asset.json";
-import memePointing from "@/assets/meme-pointing.png.asset.json";
-import memeUtility from "@/assets/meme-utility.png.asset.json";
-
 const memes = [
-  { src: memeHolding.url, alt: "XNOVA meme: holding XNOVA instead of selling meme tokens" },
-  { src: memeUtility.url, alt: "XNOVA meme: buying tokens with no utility versus buying XNOVA" },
-  { src: memeCoins.url, alt: "XNOVA monster toasting surrounded by meme coins" },
-  { src: memeCheers.url, alt: "XNOVA monster raising a glass" },
-  { src: memePointing.url, alt: "Three XNOVA monsters pointing at each other" },
-  { src: memeSlide.url, alt: "XNOVA monster sliding down a red candle chart" },
-  { src: memeSad.url, alt: "Sad XNOVA monster in front of a falling chart" },
-  { src: memeFacepalm.url, alt: "XNOVA monster facepalming" },
+  {
+    src: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot%202026-08-28%20at%2021-10-30%20Telegram%20Web-vFcGBfbbXd93YQgEyp6WamXsWozuQm.png",
+    alt: "XNOVA meme: selling meme tokens versus holding XNOVA",
+  },
+  {
+    src: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot%202026-08-28%20at%2021-11-31%20Telegram%20Web-szseJpK1Hr7yI40L2a2FgoD1OdEfFJ.png",
+    alt: "XNOVA meme: buying tokens with no utility versus buying XNOVA",
+  },
+  {
+    src: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot%202026-08-28%20at%2021-10-44%20Telegram%20Web-rcRp3Z455UCzApgqrKn2d68IJbBRkM.png",
+    alt: "XNOVA mascot surrounded by meme coins and raising a glass",
+  },
+  {
+    src: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot%202026-08-28%20at%2021-11-10%20Telegram%20Web-gMEOlzdBcVIy0ksr7UqO4bKUZE9wlp.png",
+    alt: "XNOVA mascot raising a glass",
+  },
+  {
+    src: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot%202026-08-28%20at%2021-11-25%20Telegram%20Web-R5IHTkMo1IeO593QcHFrZbLE4qwJBf.png",
+    alt: "Three XNOVA mascots pointing at one another",
+  },
+  {
+    src: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot%202026-08-28%20at%2021-11-16%20Telegram%20Web-Vaw8Uk3iWvECOqWBuTu2nVoa1Iz5dc.png",
+    alt: "XNOVA mascot sliding down a red candle chart",
+  },
+  {
+    src: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot%202026-08-28%20at%2021-11-21%20Telegram%20Web-FPMOVRyuGjtRU6gpfSYUD1CIGuKHkY.png",
+    alt: "Sad XNOVA mascot in front of a falling chart",
+  },
+  {
+    src: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot%202026-08-28%20at%2021-10-54%20Telegram%20Web-vqte8ahET2FDSOWaEN6uSeXwZsddcu.png",
+    alt: "XNOVA mascot facepalming",
+  },
 ];
 
 export function MemeStrip() {
