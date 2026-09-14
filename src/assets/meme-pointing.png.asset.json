@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "a73f576a-b97d-4cd2-8bcd-12bb219199c3",
-  "project_id": "133d27b2-5a1f-4052-87db-0309eb79ddb7",
-  "url": "/__l5e/assets-v1/a73f576a-b97d-4cd2-8bcd-12bb219199c3/meme-pointing.png",
-  "r2_key": "a/v1/133d27b2-5a1f-4052-87db-0309eb79ddb7/a73f576a-b97d-4cd2-8bcd-12bb219199c3/meme-pointing.png",
-  "original_filename": "meme-pointing.png",
-  "size": 715921,
   "content_type": "image/png",
-  "created_at": "2026-08-29T02:16:52Z"
+  "created_at": "2026-08-29T02:16:52Z",
+  "original_filename": "meme-pointing.png",
+  "project_id": "1dd85ec6-11cd-4c8c-aaf7-3fa96a18fc7a",
+  "r2_key": "a/v1/1dd85ec6-11cd-4c8c-aaf7-3fa96a18fc7a/a73f576a-b97d-4cd2-8bcd-12bb219199c3/meme-pointing.png",
+  "size": 715921,
+  "url": "/__l5e/assets-v1/a73f576a-b97d-4cd2-8bcd-12bb219199c3/meme-pointing.png",
+  "version": 1
 }
